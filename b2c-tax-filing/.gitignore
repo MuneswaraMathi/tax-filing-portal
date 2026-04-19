@@ -1,0 +1,12 @@
+# b2c-tax-filing
+
+node_modules/
+target/
+*.class
+*.jar
+*.war
+.idea/
+*.iml
+.DS_Store
+build/
+dist/
