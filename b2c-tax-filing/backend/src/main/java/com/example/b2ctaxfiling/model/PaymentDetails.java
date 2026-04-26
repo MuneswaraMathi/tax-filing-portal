@@ -37,8 +37,7 @@ public class PaymentDetails implements Serializable {
     @Column
     private String receiptContentType;
 
-    @Lob
-    @Column
+    @Column(columnDefinition = "bytea")
     private byte[] receiptData;
 
     public PaymentDetails() {}

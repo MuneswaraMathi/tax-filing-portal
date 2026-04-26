@@ -22,7 +22,7 @@ import java.util.List;
 @RequestMapping("/api/client-details")
 public class ClientDetailsController {
 
-    private static final String ADMIN_LOGIN = "subbu.repalle@gmail.com";
+    private static final String ADMIN_LOGIN = "mrao.mathi@gmail.com";
 
     private final PersonalDetailsService personalDetailsService;
     private final EmployeeDetailsService employeeDetailsService;

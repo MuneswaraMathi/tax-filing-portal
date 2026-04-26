@@ -23,8 +23,7 @@ public class EmployeeDocument implements Serializable {
     @Column(nullable = false)
     private String contentType;
 
-    @Lob
-    @Column(nullable = false)
+    @Column(nullable = false, columnDefinition = "bytea")
     private byte[] data;
 
     public EmployeeDocument() {}
